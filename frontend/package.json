@@ -1,0 +1,20 @@
+{
+  "name": "chat-sockets-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "UI del chat en tiempo real sobre sockets",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.4",
+    "vite": "^8.1.5"
+  }
+}

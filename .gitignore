@@ -1,0 +1,13 @@
+# Java / Maven
+backend/target/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Editores y SO
+.idea/
+.vscode/
+*.iml
+.DS_Store
